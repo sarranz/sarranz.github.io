@@ -25,12 +25,19 @@ a:focus-visible {
     outline-offset: 2px;
 }
 
-td {
+td,
+th {
     vertical-align: top;
     padding-right: 20px;
 }
 
-td:last-child {
+th {
+    font-weight: normal;
+    text-align: left;
+}
+
+td:last-child,
+th:last-child {
     padding-right: 0;
 }
 
@@ -68,6 +75,16 @@ img {
     flex: 1 1 300px;
 }
 
+/* Column headers for screen readers only. */
+.hidden-header span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
 .activities td {
     padding-bottom: 0.5em;
 }
@@ -92,7 +109,8 @@ td.activity-month-col {
         width: 92%;
     }
 
-    td {
+    td,
+    th {
         padding-right: 10px;
     }
 }

@@ -1,0 +1,98 @@
+/* Shared by all pages. */
+
+body {
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+    font-size: 100%;
+    line-height: 1.4;
+}
+
+a {
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    color: #D9D9D9;
+    text-decoration: none;
+}
+
+a:hover {
+    border-bottom: 0;
+    color: white;
+}
+
+a:focus-visible {
+    outline: 2px solid;
+    outline-offset: 2px;
+}
+
+td {
+    vertical-align: top;
+    padding-right: 20px;
+}
+
+td:last-child {
+    padding-right: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#page-wrap {
+    width: 80%;
+    max-width: 55em;
+    margin-top: 5%;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* Homepage. */
+
+#header {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+
+#header img {
+    border-radius: 10px;
+    align-self: center;
+}
+
+#header h1 {
+    margin-top: 0;
+}
+
+#header-text {
+    flex: 1 1 300px;
+}
+
+.activities td {
+    padding-bottom: 0.5em;
+}
+
+.activities tr + tr.year-group-start td {
+    padding-top: 0.5em;
+}
+
+td.activity-year-col,
+td.activity-month-col {
+    white-space: nowrap;
+}
+
+.pub-row td {
+    padding-bottom: 0.8em;
+}
+
+/* Phones. */
+
+@media (max-width: 600px) {
+    #page-wrap {
+        width: 92%;
+    }
+
+    td {
+        padding-right: 10px;
+    }
+}

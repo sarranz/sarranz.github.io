@@ -12,6 +12,7 @@ a {
     border-bottom-width: 1px;
     border-bottom-style: solid;
     color: #D9D9D9;
+    overflow-wrap: anywhere;
     text-decoration: none;
 }
 
@@ -112,5 +113,39 @@ td.activity-month-col {
     td,
     th {
         padding-right: 10px;
+    }
+
+    /* Stack activities: year and date on one line, description below. */
+
+    .activities,
+    .activities tbody,
+    .activities tr,
+    td.activity-description-col {
+        display: block;
+    }
+
+    td.activity-year-col,
+    td.activity-month-col {
+        display: inline;
+    }
+
+    td.activity-year-col {
+        font-weight: bold;
+    }
+
+    td.activity-year-col:empty {
+        display: none;
+    }
+
+    td.activity-description-col {
+        padding-right: 0;
+    }
+
+    .activities tr + tr.year-group-start {
+        margin-top: 0.5em;
+    }
+
+    .activities tr.year-group-start td.activity-description-col {
+        padding-top: 0;
     }
 }
